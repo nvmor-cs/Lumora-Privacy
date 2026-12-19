@@ -6,76 +6,152 @@
   <title>Datenschutzerklärung – Lumora</title>
   <style>
     body { font-family: system-ui, sans-serif; background: #0b1220; color: #eaf0f7;
-           max-width: 680px; margin: 0 auto; padding: 32px 20px; line-height: 1.6; }
+           max-width: 680px; margin: 0 auto; padding: 32px 20px; line-height: 1.6;
+           overflow-wrap: break-word; }
     h1 { font-size: 26px; } h2 { font-size: 19px; margin-top: 28px; }
     h1, h2 { text-transform: uppercase; letter-spacing: 0.03em; }
     a { color: #6fe3b8; }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
     .muted { color: #9ca3af; font-size: 14px; }
   </style>
 </head>
 <body>
-  <h1>Datenschutzerklärung</h1>
-  <p class="muted">App: Lumora · Stand: Dezember 2026 · <a href="privacy-en.html">English</a></p>
+  <h1>Datenschutz&shy;erklärung</h1>
+  <p class="muted">App: Lumora · Stand: Dezember 2026, ab Version 3.20 · <a href="privacy-en.html">English</a></p>
 
   <h2>Kurz gesagt</h2>
   <p><strong>Lumora hat kein Konto, keine Anmeldung, keine Analyse-Werkzeuge,
-  keine Werbung und keinen eigenen Server.</strong> Alles, was du einträgst,
-  bleibt auf deinem Gerät. Eine einzige Ausnahme gibt es: die Suche nach
-  Lebensmitteln – dazu unten mehr.</p>
+  keine Werbung und keinen eigenen Server.</strong> Was du einträgst,
+  speichert die App nur auf deinem Gerät, und sie schickt nichts davon
+  irgendwohin. Ins Netz geht allein die Suche nach Lebensmitteln. Kopien
+  deiner Daten entstehen nur, wenn du selbst ein Backup exportierst oder
+  wenn die Android-Sicherung deines Geräts eingeschaltet ist. Alles im
+  Einzelnen steht unten.</p>
 
-  <h2>Welche Daten verarbeitet die App?</h2>
-  <p>Alle Inhalte, die du in der App einträgst – Workouts, Trainingspläne,
-  eigene Übungen, Mahlzeiten, Ziele, Einstellungen – werden ausschließlich
-  <strong>lokal auf deinem Gerät</strong> gespeichert. Sie verlassen dein
-  Gerät nicht.</p>
+  <h2>Welche Daten speichert die App?</h2>
+  <p>Gespeichert wird, was du einträgst:</p>
+  <ul>
+    <li><strong>Training:</strong> Workouts mit Übungen, Gewichten,
+    Wiederholungen und Zeiten, Trainingspläne, eigene Übungen und
+    Bestleistungen.</li>
+    <li><strong>Ernährung:</strong> dein Ernährungstagebuch – was du wann und
+    wie viel gegessen hast –, eigene und aus der Datenbank übernommene
+    Lebensmittel sowie deine Kalorien- und Nährstoffziele.</li>
+    <li><strong>Körper und Gesundheit:</strong> Gewicht, Körperfett, Umfänge
+    (Taille, Brust, Oberarm, Oberschenkel, Hüfte), Zielgewicht und Schritte.
+    Dazu – nur wenn du sie einschaltest – Tagestracker wie Schlaf, Ruhepuls,
+    Wasser, Koffein, Alkohol und Nahrungsergänzungsmittel sowie Angaben zum
+    Befinden (Energie, Stimmung, Schlafqualität, Muskelkater, Stress).</li>
+    <li><strong>Einstellungen,</strong> etwa Sprache, Ziele und
+    Pausendauer.</li>
+  </ul>
+  <p>Ein Teil davon sind <strong>Gesundheitsdaten</strong> im Sinne von
+  Art. 9 DSGVO. Alles liegt im Speicher der App auf deinem Gerät. Wir als
+  Anbieter erhalten nichts davon – es gibt keinen Server, an den die App es
+  schicken könnte.</p>
+
+  <h2>Was die App außerdem auf dem Gerät ablegt</h2>
+  <ul>
+    <li><strong>Fehlerprotokoll:</strong> Geht etwas schief, merkt sich die
+    App die Fehlermeldung mit Zeitpunkt und App-Version, höchstens die letzten
+    20. Gesendet wird es nicht. Du findest es in den Einstellungen und kannst
+    es dort leeren oder selbst kopieren, etwa für eine Nachricht an uns.</li>
+    <li><strong>Stand vor einer Wiederherstellung:</strong> Bevor ein Backup
+    deine Daten ersetzt, legt die App den bisherigen Stand beiseite. 30 Tage
+    lang kannst du ihn in den Einstellungen zurückholen oder löschen, danach
+    löscht die App ihn selbst.</li>
+    <li><strong>Unlesbare Daten:</strong> Lässt sich Gespeichertes nicht mehr
+    lesen, legt die App es als Kopie beiseite, statt es zu überschreiben. Ob
+    du die Kopie exportierst oder löschst, entscheidest du in den
+    Einstellungen.</li>
+  </ul>
 
   <h2>Lebensmittel-Suche (Open Food Facts)</h2>
   <p>Suchst du im Ernährungsteil nach einem Lebensmittel, fragt die App die
   offene Datenbank <a href="https://de.openfoodfacts.org">Open Food Facts</a>
-  ab. Dabei wird <strong>dein Suchbegriff</strong> (oder die eingetippte
-  Barcode-Nummer) an deren Server übertragen; technisch bedingt sieht dieser
-  Server dabei auch deine IP-Adresse. Es wird keine Kennung mitgeschickt, die
-  dich oder dein Gerät wiedererkennbar macht, und es werden keine Inhalte aus
-  deinem Tagebuch übertragen – weder was du gegessen hast noch wie viel,
-  weder Ziele noch irgendetwas aus dem Trainingsteil.</p>
-  <p>Diese Anfrage passiert nur, während du aktiv im Suchfeld tippst. Wer sie
-  vermeiden will, sucht in der eigenen Liste und im mitgelieferten Grundvorrat
-  oder legt Lebensmittel selbst an – dafür braucht die App kein Netz.
-  Datenschutzerklärung von Open Food Facts:
+  ab – unter de.openfoodfacts.org und, wenn von dort keine Antwort kommt,
+  unter world.openfoodfacts.org. Dabei werden <strong>dein Suchbegriff</strong>
+  (oder die Barcode-Nummer) und die Sprache der App (de oder en) an deren
+  Server übertragen. Technisch bedingt sieht dieser Server außerdem deine
+  IP-Adresse und die Angaben, die jeder Browser mitschickt, etwa
+  Android-Version, Gerätemodell und Spracheinstellung. Es wird keine Kennung
+  mitgeschickt, die dich oder dein Gerät wiedererkennbar macht, und nichts
+  aus deinem Tagebuch – weder was du gegessen hast noch wie viel, weder Ziele
+  noch irgendetwas aus Training oder Gesundheit.</p>
+  <p>Die Anfrage passiert nur, während du aktiv suchst. Suchbegriffe und
+  Antworten legt die App nicht im Zwischenspeicher ab; nur ein Lebensmittel,
+  das du ins Tagebuch übernimmst, landet in deiner eigenen Liste. Wer die
+  Anfrage vermeiden will, sucht in der eigenen Liste und im mitgelieferten
+  Grundvorrat oder legt Lebensmittel selbst an – dafür braucht die App kein
+  Netz. Datenschutzerklärung von Open Food Facts:
   <a href="https://world.openfoodfacts.org/privacy">world.openfoodfacts.org/privacy</a>.</p>
 
   <h2>Weitergabe an Dritte</h2>
-  <p>Abgesehen von der oben beschriebenen Suchanfrage findet keine Weitergabe
-  an Dritte statt. Die App überträgt keine deiner Einträge irgendwohin.</p>
+  <p>Abgesehen von der oben beschriebenen Suchanfrage gibt die App nichts an
+  Dritte weiter. Sie lädt auch keine Skripte, Schriften oder Bilder von
+  fremden Servern; eine Sicherheitsrichtlinie in der App lässt das gar nicht
+  erst zu.</p>
+
+  <h2>Backup als Datei</h2>
+  <p>In den Einstellungen kannst du jederzeit ein Backup exportieren. Die
+  Datei enthält alle deine Einträge, auch die Gesundheitsdaten, und ist
+  <strong>nicht verschlüsselt</strong> – bewahre sie so sorgfältig auf wie
+  andere Gesundheitsunterlagen. In der Android-App gibst du sie über den
+  Teilen-Dialog an eine App deiner Wahl weiter, etwa an „Dateien“, Google
+  Drive oder dein Mailprogramm; dort gelten deren Datenschutzbestimmungen.
+  Im Browser wird sie heruntergeladen. Die Kopie, die die Android-App dafür
+  kurz in ihrem eigenen Zwischenspeicher ablegt, räumt sie beim nächsten
+  Start oder Export weg, sobald sie älter als zehn Minuten ist.</p>
+  <p>Klappt das Weitergeben nicht, zeigt die App den Inhalt als Text zum
+  Kopieren. Die Zwischenablage können auch andere Apps lesen: Füge den Text
+  gleich ein und kopiere danach etwas anderes.</p>
 
   <h2>Android-Datensicherung</h2>
-  <p>Die App erlaubt Androids automatische Sicherung („Auto Backup"). Ist sie
-  auf deinem Gerät eingeschaltet, sichert <strong>Android</strong> – nicht die
-  App – den Datenordner samt Trainings- und Ernährungsdaten in deinem
-  Google-Konto und stellt ihn nach einer Neuinstallation oder auf einem neuen
-  Gerät wieder her. Das ist dieselbe Sicherung, die für alle Apps gilt, und du
-  kannst sie in den Android-Einstellungen unter „Sicherung" abschalten. Die App
-  selbst überträgt diese Daten nirgendwohin.</p>
+  <p>Lumora erlaubt Androids eingebaute Datensicherung. Ist sie auf deinem
+  Gerät eingeschaltet, sichert <strong>Android</strong> – nicht die App – den
+  Speicher der App in deinem Google-Konto und holt ihn nach einer
+  Neuinstallation zurück; beim Umzug auf ein neues Gerät wird er mit
+  übertragen. Diese Sicherung umfasst <strong>alle oben genannten Daten,
+  auch die Gesundheitsdaten</strong>, ebenso das Fehlerprotokoll und einen
+  beiseitegelegten Stand. Ausgenommen ist nur der letzte Rohwert des
+  Schrittzählers, der allein für dieses Gerät gilt.</p>
+  <p>Es ist dieselbe Sicherung, die Android für alle Apps anbietet. Wie sie
+  gespeichert und geschützt wird, regeln Android und dein Google-Konto;
+  Lumora hat darauf keinen Zugriff. Abschalten kannst du sie in den
+  Android-Einstellungen unter „Sicherung“ (je nach Gerät unter „Google“ ›
+  „Sicherung“).</p>
 
-  <h2>Datenexport und Löschung</h2>
-  <p>Über die Einstellungen der App kannst du jederzeit ein Backup deiner
-  Daten als Datei exportieren oder sämtliche Daten unwiderruflich löschen.
-  Beim Deinstallieren der App werden alle lokal gespeicherten Daten
-  entfernt.</p>
+  <h2>Löschen</h2>
+  <p>„Alle Daten löschen“ in den Einstellungen entfernt unwiderruflich alles,
+  was Lumora auf dem Gerät gespeichert hat: Einträge und Einstellungen, die
+  gezählten Schritte, das Fehlerprotokoll, einen beiseitegelegten Stand,
+  Kopien unlesbarer Daten, Reste von Exporten und den Zwischenspeicher der
+  App. Danach startet die App wie frisch installiert. Beim Deinstallieren
+  entfernt Android ebenfalls alle lokal gespeicherten Daten.</p>
+  <p>Nicht erreichen kann die App Kopien außerhalb ihres Speichers: Backups,
+  die du exportiert und weitergegeben hast, und die Android-Sicherung in
+  deinem Google-Konto. Diese löschst du dort, wo sie liegen.</p>
 
   <h2>Berechtigungen</h2>
   <p>Die App fragt weder Standort noch Kontakte ab. Sie nutzt ein kurzes
   Vibrieren als Rückmeldung beim Antippen, den Internetzugriff für die
   Lebensmittel-Suche und – sofern du zustimmst – eine stille Benachrichtigung,
-  in der die Restzeit der Satzpause mitläuft. Ton oder Vibration am Ende der
-  Pause gibt es nicht.</p>
+  solange ein Workout läuft: mit der Restzeit der Satzpause oder der
+  bisherigen Trainingsdauer. Ton oder Vibration am Ende der Pause gibt es
+  nicht. Blendet dein Sperrbildschirm vertrauliche Inhalte aus, steht dort
+  nur „Lumora“, „Satzpause“ oder „Workout läuft“ und die Zeit – nicht Übung
+  und Gewicht.</p>
 
   <p><strong>Schrittzähler:</strong> Wer im Gesundheitsteil die Schritte
-  einschaltet, gibt der App die Berechtigung „Körperliche Aktivität". Gelesen
+  einschaltet, gibt der App die Berechtigung „Körperliche Aktivität“. Gelesen
   wird damit ausschließlich der Bewegungssensor des Geräts, der die Schritte
-  ohnehin zählt. Die Zahlen bleiben auf dem Gerät und werden nirgendwohin
-  übertragen. Ohne die Freigabe – oder auf einem Gerät ohne diesen Sensor –
-  funktioniert alles wie bisher, die Schritte trägt man dann von Hand ein.</p>
+  ohnehin zählt. Damit jeder Tag um Mitternacht abgeschlossen wird, stellt
+  die App zwei Wecker (0:00 und 3:30) und stellt sie auch nach einem
+  Neustart des Geräts wieder. Die Zahlen bleiben auf dem Gerät und werden
+  nirgendwohin übertragen. Ohne die Freigabe – oder auf einem Gerät ohne
+  diesen Sensor – funktioniert alles wie bisher, die Schritte trägt man dann
+  von Hand ein.</p>
 
   <p><strong>Kamera:</strong> nur für den Barcode-Scanner im Ernährungsteil
   und nur, solange er geöffnet ist. Das Bild wird ausschließlich auf dem Gerät

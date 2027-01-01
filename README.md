@@ -1,7 +1,7 @@
-# Lumora – Datenschutzerklärung
+# Iralon – Datenschutzerklärung
 
-Öffentliche Datenschutzerklärung der Android-App **Lumora**
-(Paket `io.github.nvmorcs.lumora`), bereitgestellt über GitHub Pages.
+Öffentliche Datenschutzerklärung der Android-App **Iralon**
+(bis Version 3.23 „Lumora“, Paket `io.github.nvmorcs.lumora`), bereitgestellt über GitHub Pages.
 
 - Deutsch: [privacy.html](privacy.html)
 - English: [privacy-en.html](privacy-en.html)
